@@ -21,7 +21,7 @@ main:
     authors: "<strong>Qiyuan Qiao</strong>, Yu Wang, Xiyu Fan, Peng Lu"
     conference_short: "ROBIO"
     conference: "IEEE International Conference on Robotics and Biomimetics (ROBIO), 2025."
-    page: "https://arxiv.org/abs/2506.14163"
+    page: "https://doi.org/10.1109/ROBIO66223.2025.11377364"
     image: "./assets/img/lasso_gripper.png"
   - title: "Wire-controlled flexible manipulator"
     authors: "<strong>Qiyuan Qiao</strong>"
