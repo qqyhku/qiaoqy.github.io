@@ -4,19 +4,19 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at the [School of Computing and Data Science](https://www.cds.hku.hk/), The University of Hong Kong, supervised by [Prof. Dong Xu](https://www.cs.hku.hk/people/academic-staff/dongxu) and [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p), working on robotics and mechanical engineering. My research focuses on robotic grasping and manipulation, including the development of adaptive grippers and the integration of computer vision and tactile sensing for intelligent object handling. During my undergraduate studies at Zhejiang University, I received guidance from [Prof. Jian Chen](https://www.sustech.edu.cn/en/faculties/jianchen.html) and [Prof. Weifei Hu](https://person.zju.edu.cn/en/weifei).
+I am a Ph.D. student at the [School of Computing and Data Science](https://www.cds.hku.hk/), The University of Hong Kong, supervised by [Prof. Dong Xu](https://www.cs.hku.hk/people/academic-staff/dongxu) and [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p), working on robotics and embodied intelligence. My work focuses on perception and motion algorithms for dynamic 3D reconstruction and manipulation, complemented by adaptive gripper design. During my undergraduate studies at Zhejiang University, I received guidance from [Prof. Jian Chen](https://www.sustech.edu.cn/en/faculties/jianchen.html) and [Prof. Weifei Hu](https://person.zju.edu.cn/en/weifei).
 
 ## Education
 
-- **Ph.D. in Computer Science** (2023-present), School of Computing and Data Science, The University of Hong Kong
-- **M.Sc. in Mechanical Engineering** (2022-2023), The University of Hong Kong  
+- **Ph.D. in Computer Science** (2025-present), School of Computing and Data Science, The University of Hong Kong
+- **M.Phil. in Mechanical Engineering** (2023-2025), The University of Hong Kong  
 - **B.Eng. in Mechatronics Engineering** (2018-2022), Zhejiang University
 
 ## Research Interests
 
 - **Robotic Grasping and Manipulation:** Adaptive grippers, dynamic object interaction, and contact-rich manipulation.
-- **3D Perception for Robotics:** 3D reconstruction and scene understanding for navigation and manipulation.
-- **Embodied Intelligence:** AI and sensor fusion for robust robotic control.
+- **3D Perception for Robotics:** 3D reconstruction, scene understanding, and world models for navigation and manipulation.
+- **Embodied Intelligence:** AI, sensor fusion, and efficient data collection for robust robotic control.
 
 ## News
 
