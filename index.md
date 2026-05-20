@@ -10,6 +10,7 @@ I am a Ph.D. student at the [School of Computing and Data Science](https://www.c
 
 - **Ph.D. in Computer Science** (2025-present), School of Computing and Data Science, The University of Hong Kong
 - **M.Phil. in Mechanical Engineering** (2023-2025), The University of Hong Kong  
+- **M.Sc. in Mechanical Engineering** (2022-2023), The University of Hong Kong  
 - **B.Eng. in Mechatronics Engineering** (2018-2022), Zhejiang University
 
 ## Research Interests
