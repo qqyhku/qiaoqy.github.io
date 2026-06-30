@@ -18,7 +18,6 @@ Ph.D. student at HKU's School of Computing and Data Science, working on robotic 
 ## Customizations
 
 - Added Chinese name display (乔启元)
-- Integrated ClustrMaps visitor tracking
 - Customized typography and styling
 - Enhanced responsive design
 

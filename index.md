@@ -30,5 +30,3 @@ I am a Ph.D. student at the [School of Computing and Data Science](https://www.c
 {% include_relative _includes/publications.md %}
 
 {% include_relative _includes/services.md %}
-
-{% include_relative _includes/visitor-map.html %}
