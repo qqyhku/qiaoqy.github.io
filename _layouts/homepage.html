@@ -8,7 +8,13 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="{{ site.description }}">
+    <meta name="description" content="{{ site.description | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ site.title | escape }} | HKU">
+    <meta property="og:description" content="{{ site.description | escape }}">
+    <meta property="og:url" content="{{ site.canonical }}">
+    <meta property="og:image" content="{{ site.avatar | absolute_url }}">
+    <meta name="twitter:card" content="summary">
     {% if site.keywords %}
     <meta name="keywords" content="{{ site.keywords }}">
     {% endif %}
@@ -35,77 +41,83 @@
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
 
   </head>
-  <body>
+  <body{% if site.auto_dark_mode %} class="auto-dark-mode"{% endif %}>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="wrapper">
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <span class="image avatar"><img src="{{ site.avatar }}" alt="Portrait of {{ site.title }}" /></span>
         {% endif %}
 
         <h1>{{ site.title }}</h1>
         {% if site.name_chinese %}
-        <h2 style="font-size: 1.2em; font-weight: normal; margin: 5px 0; color: var(--text-color); opacity: 0.8; font-family: 'KaiTi', '楷体', serif;">{{ site.name_chinese }}</h2>
+        <p class="chinese-name" lang="zh-Hans">{{ site.name_chinese }}</p>
         {% endif %}
 
         {% if site.position %}
-        <position style="font-size:0.7rem; color: #000000;">{{ site.position }}</position>
+        <span class="profile-detail">{{ site.position }}</span>
         <br>
         {% endif %}
         {% if site.affiliation %}
-        <!-- <a href="{{ site.affiliation_link }}" rel="noopener" style="font-size:0.7rem; color: #000000;"><autocolor>{{ site.affiliation }}</autocolor></a> -->
-        <span style="font-size:0.7rem; color: #000000;">{{ site.affiliation }}</span>
+        <a class="profile-detail affiliation" href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>
         <br>
         {% endif %}
         {% if site.email %}
-        <email style="font-family: serif; font-size:0.7rem; color: #000000;">{{ site.email }}</email>
+        <a class="profile-detail" href="mailto:{{ site.email }}">{{ site.email }}</a>
         {% endif %}
 
         <br>
         <br>
         <div class="social-icons">
         {% if site.google_scholar %}
-        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}" aria-label="Google Scholar" title="Google Scholar">
           <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
         </a>  
         {% endif %}
 
         {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}" aria-label="GitHub" title="GitHub">
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
 
         {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}" aria-label="LinkedIn" title="LinkedIn">
           <i class="fab fa-linkedin"></i>
         </a>
         {% endif %}
 
         {% if site.twitter %}
-        <a style="margin: 0 5px 0 0" href="{{ site.twitter }}">
+        <a style="margin: 0 5px 0 0" href="{{ site.twitter }}" aria-label="X" title="X">
           <i class="fab fa-x-twitter"></i>
         </a>
         {% endif %}
 
         {% if site.orcid %}
-        <a style="margin: 0 5px 0 0" href="{{ site.orcid }}" target="_blank">
+        <a style="margin: 0 5px 0 0" href="{{ site.orcid }}" aria-label="ORCID" title="ORCID">
           <i class="ai ai-orcid" style="font-size:1.2rem"></i>
         </a>
         {% endif %}
 
         {% if site.wechat %}
-        <a style="margin: 0 5px 0 0" href="javascript:void(0);" onclick="showWeChat('{{ site.wechat }}')" title="WeChat: {{ site.wechat }}">
+        <button type="button" class="wechat-button" data-wechat="{{ site.wechat | escape }}" onclick="showWeChat(this.dataset.wechat)" aria-label="Show WeChat ID" title="WeChat: {{ site.wechat }}">
           <i class="fab fa-weixin"></i>
-        </a>
+        </button>
         {% endif %}
         </div>
-        <br>
+        <nav class="site-nav" aria-label="Page sections">
+          <a href="#about-me">About</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#education">Education</a>
+        </nav>
 
       </header>
-      <section>
+      <main id="main-content" tabindex="-1">
 
       {{ content }}
 
@@ -115,16 +127,13 @@
       <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
       {% endif %}
 
-      </section>
-      <footer>
-        
-      </footer>
+      </main>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     
     <script>
     function showWeChat(wechatId) {
-      var message = 'You are welcome to contact me via WeChat.\\n\\nWeChat ID:';
+      var message = 'You are welcome to contact me via WeChat.\n\nWeChat ID:';
       window.prompt(message, wechatId);
     }
     </script>

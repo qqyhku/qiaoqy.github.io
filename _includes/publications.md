@@ -1,51 +1,33 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+<h2 id="publications">Publications &amp; Patents</h2>
+<p class="publication-intro">Latest work first. See <a href="{{ site.google_scholar }}">Google Scholar</a> for citations.</p>
 
 <div class="publications">
-<ol class="bibliography">
-
-{% for link in site.data.publications.main %}
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
-    {% if link.conference_short %} 
-    <abbr class="badge">{{ link.conference_short }}</abbr>
-    {% endif %}
-    {% endif %}
-  </div>
-    <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.pdf | default: link.page }}">{{ link.title }}</a></div>
-      <div class="author">{{ link.authors }}</div>
-      <div class="periodical"><em>{{ link.conference }}</em>
-      </div>
-    <div class="links">
-      {% if link.pdf %} 
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      {% endif %}
-      {% if link.code %} 
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-      {% endif %}
-      {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
-      {% endif %}
-      {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
-      {% endif %}
-      {% if link.notes %} 
-      <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.others %} 
-      {{ link.others }}
-      {% endif %}
-    </div>
-  </div>
-</div>
-</li>
-<br>
-
-{% endfor %}
-
-</ol>
+  <ol class="bibliography">
+    {% for publication in site.data.publications.main %}
+    {% assign paper_url = publication.arxiv | default: publication.page | default: publication.pdf %}
+    <li>
+      <article class="pub-row">
+        {% if publication.image %}
+        <a class="publication-media" href="{{ paper_url }}" aria-label="View {{ publication.title | escape }}">
+          <img src="{{ publication.image | relative_url }}" class="teaser" alt="{{ publication.image_alt | default: publication.title | escape }}" loading="lazy" decoding="async">
+        </a>
+        {% endif %}
+        <div class="publication-content">
+          {% if publication.conference_short %}<span class="venue-badge">{{ publication.conference_short }}</span>{% endif %}
+          <h3 class="title"><a href="{{ paper_url }}">{{ publication.title }}</a></h3>
+          <div class="author">{{ publication.authors }}</div>
+          <div class="periodical"><em>{{ publication.conference }}</em>{% if publication.notes %} <strong class="publication-note">{{ publication.notes }}</strong>{% endif %}</div>
+          <div class="links">
+            {% if publication.arxiv %}<a href="{{ publication.arxiv }}" class="btn">arXiv</a>{% endif %}
+            {% if publication.pdf %}<a href="{{ publication.pdf }}" class="btn">PDF</a>{% endif %}
+            {% if publication.code %}<a href="{{ publication.code }}" class="btn">Code</a>{% endif %}
+            {% if publication.page %}<a href="{{ publication.page }}" class="btn">{{ publication.page_label | default: "Project Page" }}</a>{% endif %}
+            {% if publication.bibtex %}<a href="{{ publication.bibtex }}" class="btn">BibTeX</a>{% endif %}
+            {% if publication.others %}{{ publication.others }}{% endif %}
+          </div>
+        </div>
+      </article>
+    </li>
+    {% endfor %}
+  </ol>
 </div>

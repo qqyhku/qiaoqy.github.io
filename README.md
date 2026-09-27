@@ -20,6 +20,8 @@ Ph.D. student at HKU's School of Computing and Data Science, working on robotic 
 - Added Chinese name display (乔启元)
 - Customized typography and styling
 - Enhanced responsive design
+- Accessible section navigation, publication links, and dark-mode profile details
+- Publication thumbnails from the original papers, displayed without cropping
 
 ## Local Development
 
@@ -34,6 +36,14 @@ Visit `http://localhost:4000`
 ## Configuration
 
 Edit `_config.yml` for personal info and `_data/publications.yml` for publications.
+
+Edit `index.md` for the biography, news, research interests, and education. Shared layout refinements live in `assets/css/homepage.css`.
+
+Add publications at the top of `main` in `_data/publications.yml`. Use `arxiv` for the abstract page, `pdf` for the PDF, and `page` for a project website. Set `page_label: "Paper"` for a publisher/DOI link or `page_label: "Patent"` for a patent. Add descriptive `image_alt` text when adding a thumbnail. Conference acceptance status is maintained manually from the author's updates.
+
+The 2026 entries use metadata from [Reverse to Advance](https://arxiv.org/abs/2607.13455) and [AdaWorldPolicy](https://arxiv.org/abs/2602.20057). Their thumbnails are resized versions of Figure 1 from the respective arXiv papers; AdaWorldPolicy's project site is [adaworldpolicy.github.io](https://adaworldpolicy.github.io/).
+
+Before publishing, run `bundle exec jekyll build` and preview at desktop and mobile widths in both light and dark mode. GitHub Pages builds and deploys updates pushed to `main`.
 
 ## License
 
