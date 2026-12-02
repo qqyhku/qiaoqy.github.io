@@ -14,9 +14,9 @@ I am a Ph.D. student at the [School of Computing and Data Science](https://www.c
 
 ## News
 
+- **[Dec. 2026]** [AdaWorldPolicy](https://adaworldpolicy.github.io/) was accepted to AAAI-27.
 - **[Nov. 2026]** [Physical Diffusion Policy](https://arxiv.org/abs/2611.04493) is on arXiv.
 - **[Sep. 2026]** NeurIPS 2026 accepted [Reverse to Advance](https://neurips.cc/virtual/2026/poster/152349) ([July preprint](https://arxiv.org/abs/2607.13455)).
-- **[Feb. 2026]** [AdaWorldPolicy](https://arxiv.org/abs/2602.20057) appeared on arXiv ([project page](https://adaworldpolicy.github.io/)).
 - **[Nov. 2025]** IEEE RA-L accepted [TORM](https://doi.org/10.1109/LRA.2025.3632680) and our [flow-aided flight paper](https://doi.org/10.1109/LRA.2025.3632608).
 - **[Oct. 2025]** IEEE RA-L accepted [Breaking the Static Assumption](https://doi.org/10.1109/LRA.2025.3623436), and ROBIO 2025 accepted [Lasso Gripper](https://doi.org/10.1109/ROBIO66223.2025.11377364).
 - **[Dec. 2022]** China granted my patent for a [wire-controlled flexible manipulator](https://patents.google.com/patent/CN218110822U/en?oq=CN218110822U) (CN218110822U).
