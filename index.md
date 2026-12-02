@@ -6,7 +6,7 @@ layout: homepage
 
 I am a Ph.D. student in Computer Science at the [School of Computing and Data Science](https://www.cds.hku.hk/), The University of Hong Kong, co-advised by [Prof. Dong Xu](https://www.cs.hku.hk/people/academic-staff/dongxu) and [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p). My research lies at the intersection of **embodied intelligence** and **robotic manipulation**, bridging physics-aware world models, data-efficient policy learning, 3D visual perception, and adaptive gripper design to enable reliable, contact-rich interaction in the physical world.
 
-Prior to my Ph.D., I completed my Master's studies in Mechanical Engineering at HKU with [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p), and received my B.Eng. in Mechatronics Engineering from Zhejiang University, where I worked with [Prof. Jian Chen](https://www.sustech.edu.cn/en/faculties/jianchen.html) and [Prof. Weifei Hu](https://person.zju.edu.cn/en/weifei). Feel free to reach out via [email](mailto:qiaoqy@connect.hku.hk) for academic discussions or research collaborations.
+Prior to my Ph.D., I received my M.Phil. and M.Sc. in Mechanical Engineering from HKU with [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p), and my B.Eng. in Mechatronics Engineering from Zhejiang University, where I worked with [Prof. Jian Chen](https://www.sustech.edu.cn/en/faculties/jianchen.html) and [Prof. Weifei Hu](https://person.zju.edu.cn/en/weifei). Feel free to reach out via [email](mailto:qiaoqy@connect.hku.hk) for academic discussions or research collaborations.
 
 ## Research Interests
 
@@ -28,7 +28,7 @@ Prior to my Ph.D., I completed my Master's studies in Mechanical Engineering at 
 ## Education
 
 - **Ph.D. in Computer Science** (2025–present), School of Computing and Data Science, The University of Hong Kong
-- **Master's in Mechanical Engineering** (2022–2025), Department of Mechanical Engineering, The University of Hong Kong
+- **M.Phil. & M.Sc. in Mechanical Engineering** (2022–2025), Department of Mechanical Engineering, The University of Hong Kong
 - **B.Eng. in Mechatronics Engineering** (2018–2022), School of Mechanical Engineering, Zhejiang University
 
 {% include_relative _includes/services.md %}
