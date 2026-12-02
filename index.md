@@ -14,14 +14,12 @@ I am a Ph.D. student at the [School of Computing and Data Science](https://www.c
 
 ## News
 
-- **[Sep. 2026]** Our paper ["Reverse to Advance"](https://arxiv.org/abs/2607.13455) has been accepted to **NeurIPS 2026**!
-- **[Jul. 2026]** ["Reverse to Advance"](https://arxiv.org/abs/2607.13455) is now on arXiv: learning hard manipulation tasks from reversed easy-task trajectories.
-- **[Feb. 2026]** ["AdaWorldPolicy"](https://arxiv.org/abs/2602.20057) is now on arXiv. See the [project page](https://adaworldpolicy.github.io/) for world-model-driven manipulation with online adaptation.
-- **[Nov. 2025]** Our paper "Flow-Aided Flight Through Dynamic Clutters From Point to Motion" has been accepted to IEEE Robotics and Automation Letters (RA-L).
-- **[Nov. 2025]** Our paper "TORM: Transparent Objects Reconstruction and Manipulation With Multi-View Segmentation" has been accepted to IEEE Robotics and Automation Letters (RA-L).
-- **[Oct. 2025]** Our paper "Breaking the Static Assumption: A Dynamic-Aware LIO Framework via Spatio-Temporal Normal Analysis" has been accepted to IEEE Robotics and Automation Letters (RA-L).
-- **[Oct. 2025]** Our paper "Lasso Gripper: A String Shooting-Retracting Mechanism for Shape-Adaptive Grasping" has been accepted to ROBIO 2025.
-- **[Dec. 2022]** My patent "Wire-controlled flexible manipulator" (CN218110822U) has been granted.
+- **[Nov. 2026]** [Physical Diffusion Policy](https://arxiv.org/abs/2611.04493) is on arXiv.
+- **[Sep. 2026]** NeurIPS 2026 accepted [Reverse to Advance](https://neurips.cc/virtual/2026/poster/152349) ([July preprint](https://arxiv.org/abs/2607.13455)).
+- **[Feb. 2026]** [AdaWorldPolicy](https://arxiv.org/abs/2602.20057) appeared on arXiv ([project page](https://adaworldpolicy.github.io/)).
+- **[Nov. 2025]** IEEE RA-L accepted [TORM](https://doi.org/10.1109/LRA.2025.3632680) and our [flow-aided flight paper](https://doi.org/10.1109/LRA.2025.3632608).
+- **[Oct. 2025]** IEEE RA-L accepted [Breaking the Static Assumption](https://doi.org/10.1109/LRA.2025.3623436), and ROBIO 2025 accepted [Lasso Gripper](https://doi.org/10.1109/ROBIO66223.2025.11377364).
+- **[Dec. 2022]** China granted my patent for a [wire-controlled flexible manipulator](https://patents.google.com/patent/CN218110822U/en?oq=CN218110822U) (CN218110822U).
 
 {% include_relative _includes/publications.md %}
 

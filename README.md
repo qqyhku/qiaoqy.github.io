@@ -41,7 +41,7 @@ Edit `index.md` for the biography, news, research interests, and education. Shar
 
 Add publications at the top of `main` in `_data/publications.yml`. Use `arxiv` for the abstract page, `pdf` for the PDF, and `page` for a project website. Set `page_label: "Paper"` for a publisher/DOI link or `page_label: "Patent"` for a patent. Add descriptive `image_alt` text when adding a thumbnail. Conference acceptance status is maintained manually from the author's updates.
 
-The 2026 entries use metadata from [Reverse to Advance](https://arxiv.org/abs/2607.13455) and [AdaWorldPolicy](https://arxiv.org/abs/2602.20057). Their thumbnails are resized versions of Figure 1 from the respective arXiv papers; AdaWorldPolicy's project site is [adaworldpolicy.github.io](https://adaworldpolicy.github.io/).
+The thumbnail for Physical Diffusion Policy shows the grape-grasping comparison from [Figure 3](https://arxiv.org/html/2611.04493v1#S5.F3). The thumbnails for Reverse to Advance and AdaWorldPolicy each show Figure 1 from the corresponding paper. [Reverse to Advance](https://arxiv.org/abs/2607.13455) · [AdaWorldPolicy](https://arxiv.org/abs/2602.20057)
 
 Before publishing, run `bundle exec jekyll build` and preview at desktop and mobile widths in both light and dark mode. GitHub Pages builds and deploys updates pushed to `main`.
 
