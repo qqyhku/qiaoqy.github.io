@@ -34,7 +34,7 @@ Visit `http://localhost:4000`
 
 ## Configuration
 
-Edit `_config.yml` for personal info and `_data/publications.yml` for publications. Update `assets/files/curriculum_vitae.pdf` after compiling the CV from `_cv/Qiyuan_Qiao_CV.tex`.
+Edit `_config.yml` for personal info (including `avatar` for the page portrait and `og_image` for the hidden social-preview cover card) and `_data/publications.yml` for publications. Update `assets/files/curriculum_vitae.pdf` after compiling the CV from `_cv/Qiyuan_Qiao_CV.tex`.
 
 Edit `index.md` for the biography, news, research interests, and education, and `_includes/services.md` for academic services. Shared layout refinements live in `assets/css/homepage.css`.
 

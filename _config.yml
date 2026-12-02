@@ -23,9 +23,13 @@ orcid: https://orcid.org/0009-0006-9154-9040
 wechat: qiaoqy2000
 # twitter: https://twitter.com/
 
-# Images (e.g., your profile picture and your website's favicon) 
+# Images (e.g., your profile picture, social share card, and website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
 avatar: ./assets/img/avatar.jpg
+og_image: /assets/img/research-homepage-cover.jpg
+og_image_width: 1200
+og_image_height: 627
+og_image_alt: "Robot Learning & Manipulation — Qiyuan Qiao, The University of Hong Kong"
 favicon: ./assets/img/favicon.svg
 favicon_dark: ./assets/img/favicon-dark.svg
 
