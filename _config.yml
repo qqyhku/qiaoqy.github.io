@@ -8,7 +8,7 @@ email: qiaoqy@connect.hku.hk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: qiyuan qiao, qiyuan, 乔启元, 喬啟元, qqy, qiaoqy, 喬启元, qiao, qiaoyuan, qiao qiyuan, qiyuanqiao, 香港大学, 香港大學, HKU, University of Hong Kong, 计算机科学, 電腦科學, Computer Science, 机器人, 機器人, robotics, robotic grasping, 机械工程, 機械工程, mechanical engineering, 计算机视觉, 電腦視覺, computer vision, 世界模型, world models, 具身智能, embodied intelligence, 高效数据收集, efficient data collection, 自适应抓取, 自適應抓取, adaptive grasping, 乔启元主页, 喬啟元主頁, qiyuan qiao homepage, qiyuan qiao website, qiyuan qiao research, qiyuan qiao publications, 乔启元研究, 喬啟元研究, 乔启元论文, 喬啟元論文
+keywords: qiyuan qiao, qiyuan, 乔启元, 喬啟元, qqy, qiaoqy, 喬启元, qiao, qiaoyuan, qiao qiyuan, qiyuanqiao, 香港大学, 香港大學, HKU, University of Hong Kong, 计算机科学, 電腦科學, Computer Science, 机器人, 機器人, robotics, robotic grasping, robotic manipulation, 机械工程, 機械工程, mechanical engineering, 计算机视觉, 電腦視覺, computer vision, 世界模型, world models, 扩散策略, diffusion policy, 3D Gaussian Splatting, MPM simulation, 具身智能, embodied intelligence, 高效数据收集, efficient data collection, 自适应抓取, 自適應抓取, adaptive grasping, NeurIPS, AAAI, IEEE RA-L, 乔启元主页, 喬啟元主頁, qiyuan qiao homepage, qiyuan qiao website, qiyuan qiao research, qiyuan qiao publications, 乔启元研究, 喬啟元研究, 乔启元论文, 喬啟元論文
 description: "Qiyuan Qiao (乔启元) is a Ph.D. student in Computer Science at HKU researching embodied intelligence, world models, data-efficient robot learning, 3D perception, and robotic manipulation."
 url: https://qiaoqiyuan.com
 canonical: https://qiaoqiyuan.com/
@@ -18,7 +18,7 @@ canonical: https://qiaoqiyuan.com/
 google_scholar: https://scholar.google.com/citations?user=RVzmlJAAAAAJ
 cv_link: assets/files/curriculum_vitae.pdf
 github_link: https://github.com/qiaoqy
-linkedin: https://www.linkedin.com/in/qiyuan-qiao-b337601b9/?originalSubdomain=hk
+linkedin: https://www.linkedin.com/in/qiyuan-qiao-b337601b9/
 orcid: https://orcid.org/0009-0006-9154-9040
 wechat: qiaoqy2000
 # twitter: https://twitter.com/

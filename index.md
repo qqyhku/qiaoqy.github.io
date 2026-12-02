@@ -16,9 +16,9 @@ Prior to my Ph.D., I completed my Master's studies in Mechanical Engineering at 
 
 ## News
 
-- **[Dec. 2026]** [AdaWorldPolicy](https://adaworldpolicy.github.io/) was accepted to AAAI-27.
-- **[Nov. 2026]** [Physical Diffusion Policy](https://arxiv.org/abs/2611.04493) is on arXiv.
-- **[Sep. 2026]** NeurIPS 2026 accepted [Reverse to Advance](https://neurips.cc/virtual/2026/poster/152349) ([July preprint](https://arxiv.org/abs/2607.13455)).
+- **[Dec. 2026]** AAAI-27 accepted [World-Model-Driven Diffusion Policy](https://arxiv.org/abs/2602.20057) ([project page](https://adaworldpolicy.github.io/)).
+- **[Nov. 2026]** [Physical Diffusion Policy](https://arxiv.org/abs/2611.04493) is available on arXiv.
+- **[Sep. 2026]** NeurIPS 2026 accepted [Reverse to Advance](https://neurips.cc/virtual/2026/poster/152349) ([arXiv](https://arxiv.org/abs/2607.13455)).
 - **[Nov. 2025]** IEEE RA-L accepted [TORM](https://doi.org/10.1109/LRA.2025.3632680) and our [flow-aided flight paper](https://doi.org/10.1109/LRA.2025.3632608).
 - **[Oct. 2025]** IEEE RA-L accepted [Breaking the Static Assumption](https://doi.org/10.1109/LRA.2025.3623436), and ROBIO 2025 accepted [Lasso Gripper](https://doi.org/10.1109/ROBIO66223.2025.11377364).
 - **[Dec. 2022]** China granted my patent for a [wire-controlled flexible manipulator](https://patents.google.com/patent/CN218110822U/en) (CN218110822U).
@@ -28,7 +28,7 @@ Prior to my Ph.D., I completed my Master's studies in Mechanical Engineering at 
 ## Education
 
 - **Ph.D. in Computer Science** (2025–present), School of Computing and Data Science, The University of Hong Kong
-- **Master's in Mechanical Engineering** (2022–2025), The University of Hong Kong
-- **B.Eng. in Mechatronics Engineering** (2018–2022), Zhejiang University
+- **Master's in Mechanical Engineering** (2022–2025), Department of Mechanical Engineering, The University of Hong Kong
+- **B.Eng. in Mechatronics Engineering** (2018–2022), School of Mechanical Engineering, Zhejiang University
 
 {% include_relative _includes/services.md %}

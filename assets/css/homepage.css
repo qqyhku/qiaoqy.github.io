@@ -1,8 +1,9 @@
 /* Shared refinements for both theme variants. */
 html { scroll-padding-top: 1.5rem; }
 body { line-height: 1.6; }
-main { width: 650px; float: right; padding: 4em 0 50px; }
-main h2 { margin-top: 2rem; }
+.wrapper::after { content: ""; display: table; clear: both; }
+main { width: 650px; float: right; padding: 3.4em 0 50px; }
+main h2 { margin-top: 2.1rem; margin-bottom: 0.9rem; padding-bottom: 0.35rem; border-bottom: 1px solid #e5e5e5; font-size: 1.45rem; }
 main h2:first-child { margin-top: 2px; }
 main li { margin-bottom: 0.4rem; }
 a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
@@ -14,9 +15,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 .site-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.85rem; margin-top: 0.9rem; font-size: 0.88rem; }
 .site-nav a { padding: 0.2rem 0; }
 .social-icons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.2rem; }
-.social-icons a { margin: 0 !important; width: 2.2rem; height: 2.2rem; line-height: 2.3rem; }
+.social-icons a { display: inline-flex; align-items: center; justify-content: center; margin: 0 !important; width: 2.2rem; height: 2.2rem; line-height: 1; border-radius: 50%; transition: transform 0.15s ease, background-color 0.15s ease; }
+.social-icons a:hover { background-color: #eaf2f8 !important; color: #043361 !important; transform: scale(1.12); }
 .wechat-button { display: inline-flex; align-items: center; justify-content: center; border: 0; padding: 0; height: 2.2rem; width: 2.2rem; background: transparent; color: #043361; border-radius: 50%; font-size: 1.15rem; cursor: pointer; transition: transform 0.15s ease, background-color 0.15s ease; }
-.wechat-button:hover { background: #f0f4f7; transform: scale(1.15); }
+.wechat-button:hover { background: #eaf2f8; transform: scale(1.12); }
 .wechat-status { margin: 0.45rem auto 0; padding: 0.25rem 0.65rem; max-width: 220px; border-radius: 999px; background: #eaf2f8; color: #043361; font-size: 0.78rem; line-height: 1.4; }
 .wechat-status[hidden] { display: none; }
 .publication-intro { margin-bottom: 1rem; font-size: 0.9rem; }
@@ -45,19 +47,26 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 .service-group h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
 .service-group ul { margin: 0 0 0.75rem; }
 @media (prefers-color-scheme: dark) {
+  .auto-dark-mode main h2 { border-color: #454958; }
+  .auto-dark-mode .social-icons a:hover { background-color: #293d50 !important; color: #9bd7f5 !important; }
   .auto-dark-mode .wechat-button { color: #3eb7f0; }
-  .auto-dark-mode .wechat-button:hover { background: #303443; }
+  .auto-dark-mode .wechat-button:hover { background: #293d50; color: #9bd7f5; }
   .auto-dark-mode .wechat-status { background: #293d50; color: #9bd7f5; }
   .auto-dark-mode .skip-link { background: #20212b; }
   .auto-dark-mode .publications-subheading { color: #3eb7f0; }
   .auto-dark-mode .publications-subheading-secondary { border-color: #454958; }
+  .auto-dark-mode .publications ol.bibliography li .teaser { border-color: #454958; }
   .auto-dark-mode .venue-badge { background: #293d50; color: #9bd7f5; }
   .auto-dark-mode .publication-note { color: #91d9aa; }
   .auto-dark-mode .publications ol.bibliography li { border-color: #454958; }
   .auto-dark-mode .publications ol.bibliography li .links a.btn { color: #9bd7f5; border-color: #65788a; }
   .auto-dark-mode .publications ol.bibliography li .links a.btn:hover { background: #293d50; border-color: #9bd7f5; }
 }
+@media screen and (min-width: 961px) {
+  header { top: 0; max-height: 100vh; overflow-y: auto; box-sizing: border-box; padding: 3.4em 0 1.5em; }
+}
 @media screen and (max-width: 960px) {
+  div.wrapper { max-width: 700px; margin: 0 auto; }
   main { float: none; width: auto; padding-top: 1.5rem; }
   header { padding-bottom: 1.5rem; }
 }

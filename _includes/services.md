@@ -3,7 +3,7 @@
 <div class="service-group">
   <h3>Reviewer</h3>
   <ul>
-    <li>ICRA, IROS, IEEE RA-L, <em>npj Artificial Intelligence</em></li>
+    <li>ICRA, IROS, IEEE RA-L, npj Artificial Intelligence</li>
   </ul>
 </div>
 
