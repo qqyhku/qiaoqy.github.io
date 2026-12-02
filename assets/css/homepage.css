@@ -11,29 +11,46 @@ a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline
 .chinese-name { font-size: 1.2em; margin: 5px 0 12px; font-family: 'KaiTi', '楷体', serif; }
 .profile-detail { font-size: 0.85rem; }
 .affiliation { color: inherit; }
-.site-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1rem; margin-top: 1rem; font-size: 0.9rem; }
-.site-nav a { padding: 0.25rem 0; }
-.wechat-button { display: inline-block; border: 0; padding: 0; height: 2.4rem; width: 2.4rem; background: transparent; color: #043361; border-radius: 50%; font-size: 1.15rem; line-height: 2.5rem; cursor: pointer; }
-.wechat-button:hover { background: #f0f4f7; }
-.publication-intro { margin-bottom: 1.25rem; font-size: 0.9rem; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.85rem; margin-top: 0.9rem; font-size: 0.88rem; }
+.site-nav a { padding: 0.2rem 0; }
+.social-icons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.2rem; }
+.social-icons a { margin: 0 !important; width: 2.2rem; height: 2.2rem; line-height: 2.3rem; }
+.wechat-button { display: inline-flex; align-items: center; justify-content: center; border: 0; padding: 0; height: 2.2rem; width: 2.2rem; background: transparent; color: #043361; border-radius: 50%; font-size: 1.15rem; cursor: pointer; transition: transform 0.15s ease, background-color 0.15s ease; }
+.wechat-button:hover { background: #f0f4f7; transform: scale(1.15); }
+.wechat-status { margin: 0.45rem auto 0; padding: 0.25rem 0.65rem; max-width: 220px; border-radius: 999px; background: #eaf2f8; color: #043361; font-size: 0.78rem; line-height: 1.4; }
+.wechat-status[hidden] { display: none; }
+.publication-intro { margin-bottom: 1rem; font-size: 0.9rem; }
 .publications { margin-top: 0; }
+.publications-subheading { margin: 0 0 0.9rem; font-size: 1.05rem; font-weight: 600; color: #043361; }
+.publications-subheading-secondary { margin-top: 1.85rem; padding-top: 1.35rem; border-top: 1px solid #e5e5e5; }
 .publications ol.bibliography li { margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e5e5e5; }
-.publications ol.bibliography li:last-child { border-bottom: 0; padding-bottom: 0; }
+.publications ol.bibliography li:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
 .publications .pub-row { display: grid; grid-template-columns: 180px minmax(0, 1fr); align-items: start; gap: 1.25rem; }
 .publication-media { display: block; margin-top: 0.25rem; }
 .publications ol.bibliography li .teaser { display: block; box-sizing: border-box; width: 100%; height: auto; max-height: 155px; margin: 0; padding: 4px; object-fit: contain; background: #fff; border: 1px solid #e5e5e5; border-radius: 6px; box-shadow: none; }
 .publication-content { min-width: 0; }
 .venue-badge { display: inline-block; margin-bottom: 0.45rem; padding: 0.15rem 0.5rem; border-radius: 4px; background: #eaf2f8; color: #043361; font-size: 0.75rem; font-weight: 600; }
-.publications h3.title { margin: 0 0 0.5rem; font-size: 1rem; line-height: 1.4; }
+.publications .title { margin: 0 0 0.45rem; font-size: 1rem; line-height: 1.4; font-weight: 600; }
 .publications .author, .publications .periodical { font-size: 0.88rem; line-height: 1.5; margin-bottom: 0.35rem; }
 .publication-note { color: #21623b; white-space: nowrap; }
 .publications .links { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.65rem; }
 .publications ol.bibliography li .links a.btn { display: inline-flex; align-items: center; min-height: 32px; box-sizing: border-box; padding: 0.2rem 0.65rem; border-radius: 4px; border-color: #9aa7b3; color: #043361; font-size: 0.8rem; }
 .publications ol.bibliography li .links a.btn:hover { background: #eaf2f8; border-color: #043361; }
+.publications ol.bibliography.bibliography-compact li { min-height: 0; margin-bottom: 0.95rem; padding-bottom: 0.95rem; }
+.publications ol.bibliography.bibliography-compact li:last-child { margin-bottom: 0; padding-bottom: 0; }
+.bibliography-compact .title { margin: 0 0 0.25rem; font-size: 0.95rem; line-height: 1.45; }
+.bibliography-compact .venue-badge { margin: 0 0.45rem 0 0; vertical-align: 1px; }
+.bibliography-compact .author, .bibliography-compact .periodical { margin-bottom: 0.15rem; font-size: 0.85rem; }
+.service-group { margin-bottom: 1rem; }
+.service-group h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
+.service-group ul { margin: 0 0 0.75rem; }
 @media (prefers-color-scheme: dark) {
   .auto-dark-mode .wechat-button { color: #3eb7f0; }
   .auto-dark-mode .wechat-button:hover { background: #303443; }
+  .auto-dark-mode .wechat-status { background: #293d50; color: #9bd7f5; }
   .auto-dark-mode .skip-link { background: #20212b; }
+  .auto-dark-mode .publications-subheading { color: #3eb7f0; }
+  .auto-dark-mode .publications-subheading-secondary { border-color: #454958; }
   .auto-dark-mode .venue-badge { background: #293d50; color: #9bd7f5; }
   .auto-dark-mode .publication-note { color: #91d9aa; }
   .auto-dark-mode .publications ol.bibliography li { border-color: #454958; }

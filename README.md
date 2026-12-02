@@ -17,10 +17,9 @@ Ph.D. student at HKU's School of Computing and Data Science, working on robotic 
 
 ## Customizations
 
-- Added Chinese name display (乔启元)
-- Customized typography and styling
-- Enhanced responsive design
-- Accessible section navigation, publication links, and dark-mode profile details
+- Added Chinese name display (乔启元) and custom vector light/dark favicons
+- Structured publications into Selected Publications and Collaborative Works & Patents
+- Accessible section navigation (including Services & CV), WeChat clipboard copy status, and `Person` JSON-LD metadata
 - Publication thumbnails from the original papers, displayed without cropping
 
 ## Local Development
@@ -35,11 +34,11 @@ Visit `http://localhost:4000`
 
 ## Configuration
 
-Edit `_config.yml` for personal info and `_data/publications.yml` for publications.
+Edit `_config.yml` for personal info and `_data/publications.yml` for publications. Update `assets/files/curriculum_vitae.pdf` after compiling the CV from `_cv/Qiyuan_Qiao_CV.tex`.
 
-Edit `index.md` for the biography, news, research interests, and education. Shared layout refinements live in `assets/css/homepage.css`.
+Edit `index.md` for the biography, news, research interests, and education, and `_includes/services.md` for academic services. Shared layout refinements live in `assets/css/homepage.css`.
 
-Add publications at the top of `main` in `_data/publications.yml`. Use `arxiv` for the abstract page, `pdf` for the PDF, and `page` for a project website. Set `page_label: "Paper"` for a publisher/DOI link or `page_label: "Patent"` for a patent. Add descriptive `image_alt` text when adding a thumbnail. Conference acceptance status is maintained manually from the author's updates.
+Add publications at the top of `main` in `_data/publications.yml`. Entries appear under **Selected Publications** by default; set `selected: false` on secondary collaborative works or patents to list them compactly under **Collaborative Works & Patents**. Use `arxiv` for the abstract page, `pdf` for the PDF, and `page` for a project website. Set `page_label: "Paper"` for a publisher/DOI link or `page_label: "Patent"` for a patent. Add descriptive `image_alt` text when adding a thumbnail. Conference acceptance status is maintained manually from the author's updates.
 
 The thumbnail for Physical Diffusion Policy shows the grape-grasping comparison from [Figure 3](https://arxiv.org/html/2611.04493v1#S5.F3). The thumbnails for Reverse to Advance and AdaWorldPolicy each show Figure 1 from the corresponding paper. [Reverse to Advance](https://arxiv.org/abs/2607.13455) · [AdaWorldPolicy](https://arxiv.org/abs/2602.20057)
 

@@ -1,14 +1,17 @@
-## Services
+<h2 id="services">Services</h2>
 
-<h3 style="margin:0 10px 0;">Reviewer</h3>
+<div class="service-group">
+  <h3>Reviewer</h3>
+  <ul>
+    <li>ICRA, IROS, IEEE RA-L, <em>npj Artificial Intelligence</em></li>
+  </ul>
+</div>
 
-<ul style="margin:0 0 20px;">
-  <li><autocolor>ICRA, IROS, RA-L, npj Artificial Intelligence</autocolor></li>
-</ul>
-
-<h3 style="margin:0 10px 0;">Teaching Assistant</h3>
-
-<ul style="margin:0 0 20px;">
-  <li><autocolor>CCST9050 Robot: Flesh, Machines, Intelligence, The University of Hong Kong</autocolor></li>
-  <li><autocolor>COMP3278 Introduction to database management systems, The University of Hong Kong</autocolor></li>
-</ul>
+<div class="service-group">
+  <h3>Teaching Assistant</h3>
+  <ul>
+    <li>COMP3314 Introduction to Machine Learning, The University of Hong Kong</li>
+    <li>COMP3278 Introduction to Database Management Systems, The University of Hong Kong</li>
+    <li>CCST9050 Robot: Flesh, Machines, Intelligence, The University of Hong Kong</li>
+  </ul>
+</div>
