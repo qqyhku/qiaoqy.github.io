@@ -87,6 +87,9 @@
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
+    {% if site.umami_website_id %}
+    <script defer src="{{ site.umami_script_url | default: 'https://cloud.umami.is/script.js' }}" data-website-id="{{ site.umami_website_id }}"></script>
+    {% endif %}
 
   </head>
   <body{% if site.auto_dark_mode %} class="auto-dark-mode"{% endif %}>

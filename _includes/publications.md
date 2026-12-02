@@ -23,6 +23,7 @@
             {% if publication.arxiv %}<a href="{{ publication.arxiv }}" class="btn">arXiv</a>{% endif %}
             {% if publication.pdf %}<a href="{{ publication.pdf }}" class="btn">PDF</a>{% endif %}
             {% if publication.code %}<a href="{{ publication.code }}" class="btn">Code</a>{% endif %}
+            {% if publication.video %}<a href="{{ publication.video }}" class="btn">Video</a>{% endif %}
             {% if publication.page %}<a href="{{ publication.page }}" class="btn">{{ publication.page_label | default: "Project Page" }}</a>{% endif %}
             {% if publication.bibtex %}<a href="{{ publication.bibtex }}" class="btn">BibTeX</a>{% endif %}
             {% if publication.others %}{{ publication.others }}{% endif %}
@@ -50,6 +51,7 @@
             {% if publication.arxiv %} · <a href="{{ publication.arxiv }}">arXiv</a>{% endif %}
             {% if publication.pdf %} · <a href="{{ publication.pdf }}">PDF</a>{% endif %}
             {% if publication.code %} · <a href="{{ publication.code }}">Code</a>{% endif %}
+            {% if publication.video %} · <a href="{{ publication.video }}">Video</a>{% endif %}
             {% if publication.page %} · <a href="{{ publication.page }}">{{ publication.page_label | default: "Project Page" }}</a>{% endif %}
             {% if publication.bibtex %} · <a href="{{ publication.bibtex }}">BibTeX</a>{% endif %}
           </div>
