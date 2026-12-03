@@ -6,7 +6,7 @@ layout: homepage
 
 I am a Ph.D. student in Computer Science at the [School of Computing and Data Science](https://www.cds.hku.hk/), The University of Hong Kong, co-advised by [Prof. Dong Xu](https://www.cs.hku.hk/people/academic-staff/dongxu) and [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p). My research lies at the intersection of **embodied intelligence** and **robotic manipulation**, bridging physics-aware world models, data-efficient policy learning, 3D visual perception, and adaptive gripper design to enable reliable, contact-rich interaction in the physical world.
 
-Prior to my Ph.D., I received my M.Phil. and M.Sc. in Mechanical Engineering from HKU with [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p), and my B.Eng. in Mechatronics Engineering from Zhejiang University, where I worked with [Prof. Jian Chen](https://www.sustech.edu.cn/en/faculties/jianchen.html) and [Prof. Weifei Hu](https://person.zju.edu.cn/en/weifei). Feel free to reach out via [email](mailto:qiaoqy@connect.hku.hk) for academic discussions or research collaborations.
+Prior to my Ph.D., I received my M.Phil. and M.Sc. in Mechanical Engineering from HKU with [Prof. Peng Lu](https://mech.hku.hk/academic-staff/lu-p), and my B.Eng. in Mechatronics Engineering from Zhejiang University, where I worked with [Prof. Jian Chen](https://scholar.google.com/citations?user=TwA1iewAAAAJ&hl=en) and [Prof. Weifei Hu](https://person.zju.edu.cn/en/weifei). Feel free to reach out via [email](mailto:qiaoqy@connect.hku.hk) for academic discussions or research collaborations.
 
 ## Research Interests
 

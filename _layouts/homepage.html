@@ -142,10 +142,7 @@
         {% endif %}
 
         {% if site.cv_link %}
-        {% assign default_cv_filename = site.cv_download_prefix | default: "Qiyuan_Qiao_CV" %}
-        {% if site.cv_updated %}{% assign cv_date_str = site.cv_updated | date: "%Y-%m-%d" %}{% assign default_cv_filename = default_cv_filename | append: "_" | append: cv_date_str %}{% endif %}
-        {% assign default_cv_filename = default_cv_filename | append: ".pdf" %}
-        <a class="cv-download-link" href="{{ site.cv_link | relative_url }}" download="{{ default_cv_filename }}" aria-label="Curriculum Vitae (PDF)" title="Curriculum Vitae (PDF)">
+        <a href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener" aria-label="View CV (PDF, opens in a new tab)" title="View CV (PDF)">
           <i class="ai ai-cv" style="font-size:1.25rem"></i>
         </a>
         {% endif %}
@@ -190,7 +187,7 @@
           <a href="#education">Education</a>
           <a href="#services">Services</a>
           {% if site.cv_link %}
-          <a class="cv-download-link" href="{{ site.cv_link | relative_url }}" download="{{ default_cv_filename }}">CV</a>
+          <a href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener" aria-label="View CV (PDF, opens in a new tab)">CV</a>
           {% endif %}
         </nav>
 
@@ -252,105 +249,6 @@
         renderWeChatStatus((ok ? 'WeChat ID copied: ' : 'WeChat ID: ') + wechatId);
       }
     }
-
-    (function () {
-      var cvLinks = document.querySelectorAll('a.cv-download-link');
-      if (!cvLinks.length || typeof window.fetch !== 'function') return;
-
-      var cvPrefix = {{ site.cv_download_prefix | default: "Qiyuan_Qiao_CV" | jsonify }};
-      var cvHref = cvLinks[0].getAttribute('href');
-      var cvMetaPromise = null;
-      var resolvedFilename = null;
-
-      function matchPdfDate(text) {
-        return text.match(/\/ModDate\s*\((?:D:)?(\d{4})(\d{2})(\d{2})/) ||
-               text.match(/\/CreationDate\s*\((?:D:)?(\d{4})(\d{2})(\d{2})/) ||
-               text.match(/xmp:(?:ModifyDate|CreateDate)>(\d{4})-(\d{2})-(\d{2})/);
-      }
-
-      function extractPdfDate(bytes) {
-        var decoder = typeof TextDecoder === 'function' ? new TextDecoder('latin1') : null;
-        var tailStart = bytes.length > 16384 ? bytes.length - 16384 : 0;
-        var sample = decoder
-          ? decoder.decode(bytes.subarray(tailStart))
-          : String.fromCharCode.apply(null, bytes.subarray(tailStart));
-        var match = matchPdfDate(sample);
-        if (!match && tailStart > 0 && decoder) {
-          match = matchPdfDate(decoder.decode(bytes));
-        }
-        return match ? (match[1] + '-' + match[2] + '-' + match[3]) : null;
-      }
-
-      function applyFilename(filename) {
-        resolvedFilename = filename;
-        for (var i = 0; i < cvLinks.length; i++) {
-          cvLinks[i].setAttribute('download', filename);
-        }
-      }
-
-      function loadCvBuffer() {
-        if (!cvMetaPromise) {
-          cvMetaPromise = fetch(cvHref, { cache: 'no-cache' })
-            .then(function (resp) {
-              if (!resp.ok) throw new Error('Failed to fetch CV');
-              var lastMod = resp.headers.get('Last-Modified');
-              return resp.arrayBuffer().then(function (buf) {
-                var dateStr = extractPdfDate(new Uint8Array(buf));
-                if (!dateStr && lastMod) {
-                  var d = new Date(lastMod);
-                  if (!isNaN(d.getTime())) {
-                    dateStr = d.toISOString().slice(0, 10);
-                  }
-                }
-                var filename = cvPrefix + (dateStr ? '_' + dateStr : '') + '.pdf';
-                applyFilename(filename);
-                return { buffer: buf, filename: filename };
-              });
-            })
-            .catch(function (err) {
-              cvMetaPromise = null;
-              throw err;
-            });
-        }
-        return cvMetaPromise;
-      }
-
-      for (var i = 0; i < cvLinks.length; i++) {
-        cvLinks[i].addEventListener('mouseenter', loadCvBuffer, { passive: true });
-        cvLinks[i].addEventListener('focus', loadCvBuffer, { passive: true });
-        cvLinks[i].addEventListener('click', function (e) {
-          if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) {
-            return;
-          }
-          if (resolvedFilename) {
-            return;
-          }
-          e.preventDefault();
-          var fallbackHref = this.href;
-          var fallbackName = this.getAttribute('download') || (cvPrefix + '.pdf');
-          loadCvBuffer().then(function (res) {
-            var blob = new Blob([res.buffer], { type: 'application/pdf' });
-            var blobUrl = URL.createObjectURL(blob);
-            var tempLink = document.createElement('a');
-            tempLink.style.display = 'none';
-            tempLink.href = blobUrl;
-            tempLink.setAttribute('download', res.filename);
-            document.body.appendChild(tempLink);
-            tempLink.click();
-            document.body.removeChild(tempLink);
-            setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 10000);
-          }).catch(function () {
-            var tempLink = document.createElement('a');
-            tempLink.style.display = 'none';
-            tempLink.href = fallbackHref;
-            tempLink.setAttribute('download', fallbackName);
-            document.body.appendChild(tempLink);
-            tempLink.click();
-            document.body.removeChild(tempLink);
-          });
-        });
-      }
-    })();
     </script>
   </body>
 </html>
